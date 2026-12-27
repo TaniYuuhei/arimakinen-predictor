@@ -3,6 +3,8 @@
 第71回有馬記念（2026年12月27日・中山11R・芝2500m）の予想アプリの静的版です。
 GitHub Pages で公開するための単一ファイル構成（`index.html` のみ、CSS/JS内蔵）です。
 
+公開URL: https://taniyuuhei.github.io/arimakinen-predictor/
+
 ## 内容
 
 - 本命ボード（予想スコア上位5頭に ◎○▲△☆）
